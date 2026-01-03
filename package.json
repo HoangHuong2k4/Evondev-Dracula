@@ -1,0 +1,74 @@
+{
+  "name": "dracula-high-contrast",
+  "displayName": "Evondev Dracula",
+  "description": "Dracula Theme High Contrast - base on Dracula Official Theme",
+  "version": "0.2.88",
+  "publisher": "evondev",
+  "engines": {
+    "vscode": "^1.20.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/evondev/evondev-dracula"
+  },
+  "icon": "icon.png",
+  "categories": [
+    "Themes"
+  ],
+  "scripts": {
+    "package": "vsce package",
+    "publish": "vsce publish"
+  },
+  "devDependencies": {
+    "@vscode/vsce": "^2.22.0"
+  },
+  "contributes": {
+    "themes": [
+      {
+        "label": "Evondev Dracula New Contrast",
+        "uiTheme": "vs-dark",
+        "path": "./themes/Dracula-new-contrast.json"
+      },
+      {
+        "label": "Evondev Dracula High Contrast New Color",
+        "uiTheme": "vs-dark",
+        "path": "./themes/Dracula-high-contrast-new-color.json"
+      },
+      {
+        "label": "Evondev Dracula Night Contrast New Color",
+        "uiTheme": "vs-dark",
+        "path": "./themes/Dracula-night-contrast-new-color.json"
+      },
+      {
+        "label": "Evondev Dracula High Contrast",
+        "uiTheme": "vs-dark",
+        "path": "./themes/Dracula-high-contrast.json"
+      },
+      {
+        "label": "Evondev Dracula Night Contrast",
+        "uiTheme": "vs-dark",
+        "path": "./themes/Dracula-night-contrast.json"
+      },
+      {
+        "label": "Evondev Dracula Normal Contrast",
+        "uiTheme": "vs-dark",
+        "path": "./themes/Dracula-normal-contrast.json"
+      },
+      {
+        "label": "Evondev Dracula Author",
+        "uiTheme": "vs-dark",
+        "path": "./themes/Dracula-evondev-author.json"
+      },
+      {
+        "label": "Evondev Dracula Darker Contrast",
+        "uiTheme": "vs-dark",
+        "path": "./themes/Dracula-darker-contrast.json"
+      },
+      {
+        "label": "Evondev Dracula Darker Contrast New Color",
+        "uiTheme": "vs-dark",
+        "path": "./themes/Dracula-darker-contrast-new-color.json"
+      }
+    ]
+  }
+}
